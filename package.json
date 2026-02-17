@@ -1,0 +1,29 @@
+{
+  "name": "sakura-launcher",
+  "version": "1.0.0",
+  "description": "A stupid piracy launcher",
+  "homepage": "https://github.com/SakuraBlossomTree/sakura-launcher#readme",
+  "bugs": {
+    "url": "https://github.com/SakuraBlossomTree/sakura-launcher/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/SakuraBlossomTree/sakura-launcher.git"
+  },
+  "license": "MIT",
+  "author": "SakuraBlossomTree",
+  "type": "commonjs",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "test": "npm test"
+  },
+  "devDependencies": {
+    "electron": "^40.4.1"
+  },
+  "dependencies": {
+    "axios": "^1.13.5",
+    "jsdom": "^28.1.0",
+    "node-localstorage": "^3.0.5"
+  }
+}
